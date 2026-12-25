@@ -410,20 +410,22 @@ const sign = (w, h, x, y, z, parent, turn = 0, ink = '#f5a300', back = '#0b0b0e'
   const c = document.createElement('canvas');
   c.width = 512; c.height = Math.round(512 * h / w);
   const g = c.getContext('2d');
-  g.fillStyle = back; g.fillRect(0, 0, c.width, c.height);
+  if (back) { g.fillStyle = back; g.fillRect(0, 0, c.width, c.height); }
   g.fillStyle = ink; g.textAlign = 'center'; g.textBaseline = 'middle';
   g.font = `800 ${c.height * .72}px Archivo, Arial, sans-serif`;
   g.fillText('MECAN', c.width / 2, c.height * .54, c.width * .92);
   const tex = new THREE.CanvasTexture(c);
   tex.colorSpace = THREE.SRGBColorSpace;
-  const o = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshBasicMaterial({ map: tex }));
+  const o = new THREE.Mesh(new THREE.PlaneGeometry(w, h), back
+    ? new THREE.MeshBasicMaterial({ map: tex })
+    : new THREE.MeshStandardMaterial({ map: tex, transparent: true, roughness: .65, metalness: .15 }));
   o.position.set(x, y, z);
   o.rotation.y = turn;
   parent.add(o);
 };
 document.fonts.load('800 100px Archivo').finally(() => {
-  sign(4.4, .8, -2, 2.8, 1.33, passing);
-  sign(4.4, .8, -2, 2.8, -1.33, passing, Math.PI);
+  sign(4.8, 1.25, -2, 2.8, 1.29, passing, 0, '#e9e6df', null);
+  sign(4.8, 1.25, -2, 2.8, -1.29, passing, Math.PI, '#e9e6df', null);
   sign(5, .8, -1, .8, 1.52, tower, 0, '#0b0b0e', '#f1f2f4');
   sign(2.6, .6, -1, 1.6, 3.62 - 2, office, 0);
 });
