@@ -2,6 +2,13 @@
 (() => {
   const pages = ['hakkimizda', 'filo', 'hizmetler', 'platform', 'sahadan', 'iletisim'];
   const sections = document.querySelectorAll('main > section');
+  // phones: the links live in a panel behind the menu button
+  const head = document.querySelector('.mcn-ust'), menu = head.querySelector('.mcn-menu');
+  const toggle = open => { head.classList.toggle('mcn-acik', open); menu.setAttribute('aria-expanded', open); };
+  menu.addEventListener('click', () => toggle(!head.classList.contains('mcn-acik')));
+  addEventListener('keydown', e => { if (e.key === 'Escape') toggle(false); });
+  addEventListener('click', e => { if (!menu.contains(e.target)) toggle(false); });
+
   const show = () => {
     const hash = location.hash.slice(1);
     if (hash === 'icerik' && document.documentElement.dataset.sayfa) return;   // skip link stays on the screen you are on

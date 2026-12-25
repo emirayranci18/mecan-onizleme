@@ -1,5 +1,6 @@
 .mcn-ust { position: sticky; top: 0; z-index: 20; display: flex; align-items: center; gap: 28px; height: 84px; padding: 0 var(--mcn-kenar); background: linear-gradient(rgb(7 7 10 / .95), rgb(7 7 10 / .7)); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
 .mcn-marka { flex: none; }
+.mcn-menu { display: none; }
 .mcn-marka img { width: 128px; }
 .mcn-ust nav { display: flex; gap: 4px; margin-left: auto; }
 .mcn-ust nav a { text-decoration: none; font-size: 1rem; font-weight: 500; color: var(--mcn-metin); padding: 8px 16px; border-radius: 999px; transition: background .2s, color .2s; }

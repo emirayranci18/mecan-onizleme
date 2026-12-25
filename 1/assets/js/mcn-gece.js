@@ -568,7 +568,7 @@ function frame() {
   const w = canvas.clientWidth, h = canvas.clientHeight, narrow = w < 700;
   renderer.setSize(w, h, false);
   camera.aspect = w / h;
-  camera.fov = narrow ? 52 : 30;
+  camera.fov = narrow ? 38 : 30;
   const far = narrow ? 1.6 : 1.9;
   camera.position.set(-30 * far, 19 * far, 62 * far);
   camera.lookAt(-2, 3, -4);
@@ -579,7 +579,7 @@ function frame() {
   const roof = new THREE.Vector3(-14, 9, -41).project(camera);
   const rect = document.querySelector('.mcn-gece .mcn-dugme').getBoundingClientRect();
   const button = rect.height ? rect.bottom + scrollY : h * .6;   // no button on the other screens
-  camera.setViewOffset(w, h, narrow ? w * -.03 : 0, (1 - roof.y) / 2 * h - button - (narrow ? 40 + h * .06 : h * .02), w, h);
+  camera.setViewOffset(w, h, narrow ? w * -.14 : 0, (1 - roof.y) / 2 * h - button - (narrow ? h * .11 : h * .02), w, h);
   camera.updateProjectionMatrix();
 }
 addEventListener('resize', frame);
@@ -593,6 +593,12 @@ renderer.setAnimationLoop(now => {
   if (!calm) { clock += dt; cycle += dt / pace; }
   pose(cycle);
   yard();
+  // a tall phone cannot hold the whole yard at a readable size, so the view drifts slowly from one end to the other
+  const view = camera.view;
+  if (view && view.fullWidth < 700) {
+    view.offsetX = view.fullWidth * (-.19 + .72 * Math.sin(clock * .22));
+    camera.updateProjectionMatrix();
+  }
   renderer.render(scene, camera);
 });
 

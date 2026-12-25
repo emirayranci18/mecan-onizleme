@@ -5,13 +5,22 @@
   .mcn-iletisim ul { grid-template-columns: 1fr; }
 }
 @media (max-width: 800px) {
-  .mcn-ust { flex-wrap: wrap; align-content: center; justify-content: space-between; gap: 6px 16px; height: 128px; padding-inline: 16px; }
+  .mcn-ust { gap: 10px; padding-inline: 16px; }
   .mcn-marka img { width: 116px; }
   .mcn-ust .mcn-dugme { padding: 11px 22px; }
-  .mcn-ust nav { order: 1; width: 100%; margin: 0; justify-content: space-between; }
-  .mcn-ust nav a { padding: 6px 4px; font-size: .8125rem; }
-  .mcn-gece { margin-top: -128px; }
-  .mcn-gece > div { padding-top: 140px; }
+  .mcn-ust .mcn-dugme { margin-left: auto; }
+  [data-sayfa] .mcn-ust nav { display: none; }
+  .mcn-ust nav { position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; gap: 0; margin: 0; padding: 4px 16px 16px; background: #07070a; border-bottom: 1px solid var(--mcn-cizgi); box-shadow: 0 24px 40px #000a; }
+  .mcn-ust.mcn-acik nav { display: flex; }
+  .mcn-ust nav a { padding: 14px 16px; font-size: 1.0625rem; border-radius: 12px; }
+  [data-sayfa] .mcn-menu { display: grid; flex: none; place-items: center; width: 44px; height: 44px; color: var(--mcn-metin); background: transparent; border: 1px solid rgb(255 255 255 / .18); border-radius: 50%; cursor: pointer; }
+  .mcn-menu span, .mcn-menu span::before, .mcn-menu span::after { display: block; width: 18px; height: 2px; background: currentColor; border-radius: 2px; }
+  .mcn-menu span { position: relative; }
+  .mcn-menu span::before, .mcn-menu span::after { content: ''; position: absolute; left: 0; top: -6px; }
+  .mcn-menu span::after { top: 6px; }
+  .mcn-acik .mcn-menu span { background: transparent; }
+  .mcn-acik .mcn-menu span::before { top: 0; background: var(--mcn-metin); transform: rotate(45deg); }
+  .mcn-acik .mcn-menu span::after { top: 0; background: var(--mcn-metin); transform: rotate(-45deg); }
   .mcn-3d { opacity: .8; }
   .mcn-giris, .mcn-bolum { padding-inline: 16px; }
   .mcn-bolum { padding-top: 96px; }
@@ -49,4 +58,4 @@
 
 /* Hakkımızda has little text: on its own screen it sits in the middle, not stuck under the menu */
 [data-sayfa="hakkimizda"] main > .mcn-hakkinda { display: flex; flex-direction: column; justify-content: center; min-height: calc(100svh - 180px); padding-top: 0; }
-@media (max-width: 800px) { [data-sayfa="hakkimizda"] main > .mcn-hakkinda { min-height: calc(100svh - 224px); } }
+@media (max-width: 800px) { [data-sayfa="hakkimizda"] main > .mcn-hakkinda { justify-content: flex-start; padding-top: 32px; } }
