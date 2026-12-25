@@ -577,7 +577,8 @@ function frame() {
   camera.updateProjectionMatrix();
   camera.updateMatrixWorld();
   const roof = new THREE.Vector3(-14, 9, -41).project(camera);
-  const button = document.querySelector('.mcn-gece .mcn-dugme').getBoundingClientRect().bottom + scrollY;
+  const rect = document.querySelector('.mcn-gece .mcn-dugme').getBoundingClientRect();
+  const button = rect.height ? rect.bottom + scrollY : h * .6;   // no button on the other screens
   camera.setViewOffset(w, h, narrow ? w * -.03 : 0, (1 - roof.y) / 2 * h - button - (narrow ? 40 + h * .06 : h * .02), w, h);
   camera.updateProjectionMatrix();
 }
