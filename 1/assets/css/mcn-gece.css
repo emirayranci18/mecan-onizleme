@@ -1,0 +1,16 @@
+/* Gece sahası tüm sayfanın arkasında sabit durur; bölümler yarı saydam kartlarla üstünden geçer */
+html { background: linear-gradient(#07070a 0%, #0d1224 55%, #231a14 88%, #07070a 100%) fixed #07070a; }
+body { background: none; }
+:root { --mcn-yuzey: rgb(17 17 22 / .76); }
+.mcn-giris h2, .mcn-bolum > h2, .mcn-bolum > h3, .mcn-bolum > p, .mcn-not, .mcn-sektor, footer { text-shadow: 0 1px 12px #000, 0 0 3px #000; }
+.mcn-gece { position: relative; margin-top: -84px; min-height: 640px; height: 100vh; height: 100svh; }
+.mcn-gece canvas { position: fixed; z-index: -1; left: 0; top: 0; width: 100%; height: 100vh; height: 100lvh; pointer-events: none; opacity: .75; filter: saturate(.9); }
+.mcn-gece > div { position: relative; display: flex; flex-direction: column; align-items: center; gap: 22px; padding: calc(80px + 11vh) 20px 0; text-align: center; }
+.mcn-gece h1 { max-width: 14ch; }
+.mcn-gece p { color: var(--mcn-soluk); font-size: 1.0625rem; max-width: 50ch; }
+.mcn-gece canvas { transition: filter .5s, opacity .5s; }
+.mcn-asagi .mcn-gece canvas { filter: blur(10px) saturate(.7); opacity: .38; }
+/* the headline is the focal point of the first screen */
+.mcn-gece > div { padding-top: calc(80px + 6vh); gap: 24px; }
+.mcn-gece h1 { font-size: clamp(3rem, min(10.5vw, 17vh), 10rem); line-height: .98; max-width: 9em; text-shadow: 0 6px 40px #000c; }
+.mcn-gece h1 span { color: var(--mcn-amber); }

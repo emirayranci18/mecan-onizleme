@@ -1,0 +1,8 @@
+.mcn-ust { position: sticky; top: 0; z-index: 20; display: flex; align-items: center; gap: 28px; height: 84px; padding: 0 var(--mcn-kenar); background: linear-gradient(rgb(7 7 10 / .95), rgb(7 7 10 / .7)); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
+.mcn-marka { flex: none; }
+.mcn-marka img { width: 128px; }
+.mcn-ust nav { display: flex; gap: 4px; margin-left: auto; }
+.mcn-ust nav a { text-decoration: none; font-size: 1rem; font-weight: 500; color: var(--mcn-metin); padding: 8px 16px; border-radius: 999px; transition: background .2s, color .2s; }
+.mcn-ust nav a:hover { color: var(--mcn-amber); background: rgb(255 255 255 / .06); }
+.mcn-dugme { display: inline-block; background: var(--mcn-amber); color: #100a00; font-weight: 600; font-size: 1rem; text-decoration: none; padding: 12px 26px; border-radius: 999px; white-space: nowrap; transition: background .2s, transform .2s; }
+.mcn-dugme:hover { background: #ffb726; transform: translateY(-1px); }

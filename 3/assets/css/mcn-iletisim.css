@@ -1,0 +1,25 @@
+.mcn-iletisim { margin: 140px 12px 0; padding: clamp(40px, 7vw, 96px) max(20px, calc(var(--mcn-kenar) - 12px)); background: var(--mcn-amber); color: #100a00; border-radius: 32px; }
+.mcn-iletisim ::selection { background: #000; color: var(--mcn-amber); }
+.mcn-iletisim :focus-visible { outline-color: #000; }
+.mcn-iletisim h2 { font-size: clamp(2.25rem, 6vw, 5rem); max-width: 14ch; margin-bottom: 56px; }
+.mcn-iletisim ul { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.mcn-iletisim li { padding: 28px; background: #100a00; color: var(--mcn-metin); border-radius: var(--mcn-kose); }
+.mcn-iletisim li p { font-size: .8125rem; color: var(--mcn-soluk); margin: 4px 0 28px; }
+.mcn-iletisim a { display: block; overflow-wrap: anywhere; font-size: .8125rem; color: var(--mcn-soluk); }
+.mcn-iletisim li :focus-visible { outline-color: var(--mcn-amber); }
+.mcn-iletisim a.mcn-tel { font-size: clamp(1.25rem, 2vw, 1.6rem); font-weight: 600; letter-spacing: -.02em; color: var(--mcn-amber); text-decoration: none; margin-bottom: 6px; }
+.mcn-iletisim a.mcn-tel:hover { text-decoration: underline; }
+footer { display: flex; justify-content: space-between; gap: 16px; padding: 36px var(--mcn-kenar); font-size: .8125rem; color: var(--mcn-soluk); }
+
+/* teklif formu: mesajı WhatsApp'a hazırlar (amber zemin) */
+.mcn-teklif > p { margin-bottom: 24px; font-weight: 500; color: #120c00; }
+.mcn-alanlar { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px 16px; margin-bottom: 40px; }
+.mcn-alanlar label { display: flex; flex-direction: column; gap: 8px; font-size: .9rem; font-weight: 600; color: #120c00; }
+.mcn-alanlar .mcn-genis { grid-column: 1 / -1; }
+.mcn-alanlar :is(input, select, textarea) { width: 100%; min-height: 48px; padding: 12px 14px; font: inherit; font-weight: 400; color: #131316; background: #fff; border: 1px solid #120c0055; border-radius: 8px; color-scheme: light; }
+.mcn-alanlar textarea { resize: vertical; }
+.mcn-alanlar ::placeholder { color: #66656d; }
+.mcn-alanlar :focus-visible { outline: 3px solid #120c00; }
+.mcn-wa { display: inline-flex; gap: 10px; align-items: center; align-self: flex-start; min-height: 46px; margin: 6px 0 12px; padding: 0 18px; font: 600 .95rem Archivo, sans-serif; color: #120c00; background: #f5a300; border: 0; border-radius: 8px; cursor: pointer; }
+.mcn-wa:hover { filter: brightness(1.15); }
+@media (max-width: 900px) { .mcn-alanlar { grid-template-columns: 1fr; } }

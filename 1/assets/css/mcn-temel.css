@@ -1,0 +1,30 @@
+:root {
+  --mcn-amber: #f5a300;
+  --mcn-zemin: #07070a;
+  --mcn-yuzey: #111116;
+  --mcn-yuzey-2: #1a1a21;
+  --mcn-cizgi: rgb(255 255 255 / .09);
+  --mcn-metin: #f6f5f2;
+  --mcn-soluk: #a7a6ad;
+  --mcn-kenar: max(20px, calc((100vw - 1240px) / 2));
+  --mcn-kose: 24px;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 100px; }
+body { background: var(--mcn-zemin); color: var(--mcn-metin); font: 400 1rem/1.65 Archivo, system-ui, sans-serif; caret-color: var(--mcn-amber); -webkit-font-smoothing: antialiased; }
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; text-underline-offset: .25em; }
+ul { list-style: none; }
+::selection { background: var(--mcn-amber); color: #000; }
+:focus-visible { outline: 2px solid var(--mcn-amber); outline-offset: 3px; }
+h1, h2, h3 { line-height: 1.08; text-wrap: balance; letter-spacing: -.035em; }
+h1 { font-size: clamp(2.75rem, 7vw, 6rem); font-weight: 600; }
+h2 { font-size: clamp(2rem, 4.4vw, 3.5rem); font-weight: 600; margin-bottom: 20px; }
+h3 { font-size: 1.2rem; font-weight: 600; letter-spacing: -.02em; }
+p { max-width: 62ch; }
+.mcn-atla { position: absolute; left: -999px; }
+.mcn-atla:focus { left: 8px; top: 8px; z-index: 30; background: var(--mcn-amber); color: #000; padding: 8px 16px; }
+/* wide cut of Archivo for headings */
+h1, h2, h3, dt { font-stretch: 118%; font-weight: 700; letter-spacing: -.02em; }
+h1 { font-size: clamp(2.4rem, 6vw, 5.2rem); }

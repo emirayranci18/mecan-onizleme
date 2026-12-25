@@ -1,0 +1,40 @@
+@media (max-width: 1000px) {
+  .mcn-liste div:nth-child(n) { grid-column: span 6; grid-row: auto; }
+  .mcn-liste div:nth-child(1), .mcn-liste div:nth-child(5) { grid-column: span 12; min-height: 320px; }
+  .mcn-platform ul { grid-template-columns: repeat(3, 1fr); }
+  .mcn-iletisim ul { grid-template-columns: 1fr; }
+}
+@media (max-width: 800px) {
+  .mcn-ust { justify-content: space-between; padding-inline: 16px; }
+  .mcn-marka img { width: 116px; }
+  .mcn-ust .mcn-dugme { padding: 11px 22px; }
+  .mcn-ust nav { display: none; }
+  .mcn-gece canvas { opacity: .8; }
+  .mcn-giris, .mcn-bolum { padding-inline: 16px; }
+  .mcn-bolum { padding-top: 96px; }
+  .mcn-secici { width: 100%; justify-content: space-between; padding: 4px; border-radius: 18px; }
+  .mcn-secici button { flex: 1; padding: 12px 0; font-size: 1.05rem; border-radius: 14px; }
+  .mcn-secici small { display: block; margin: 4px 0 0; }
+  .mcn-vinc, #mcn-v30, #mcn-v250 { grid-template-columns: 1fr; min-height: 0; }
+  .mcn-vinc img { height: 280px; }
+  #mcn-v30 img, #mcn-v250 img { height: 420px; }
+  .mcn-liste div:nth-child(n) { grid-column: span 12; }
+  .mcn-sektor div { grid-template-columns: 1fr; gap: 6px; }
+  .mcn-platform ul { grid-template-columns: repeat(2, 1fr); }
+  .mcn-galeri { grid-template-columns: 1fr; grid-auto-rows: 240px; }
+  .mcn-galeri figure:nth-child(n) { grid-column: auto; }
+  .mcn-iletisim { margin-inline: 8px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .mcn-js .mcn-vinc.mcn-aktif { animation: none; }
+  .mcn-galeri img { transition: none; }
+}
+@media (max-width: 1000px) {
+  .mcn-liste div:nth-child(5) { grid-column: span 12; order: 1; }
+  .mcn-liste div:nth-child(6) { grid-column: span 6; }
+}
+@media (max-width: 800px) {
+  .mcn-liste div:nth-child(6) { grid-column: span 12; }
+  .mcn-platform ul.mcn-isler { grid-template-columns: 1fr; }
+}
