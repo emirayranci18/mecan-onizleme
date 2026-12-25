@@ -11,6 +11,6 @@ body { background: none; }
 .mcn-gece canvas { transition: filter .5s, opacity .5s; }
 .mcn-asagi .mcn-gece canvas { filter: blur(10px) saturate(.7); opacity: .38; }
 /* the headline is the focal point of the first screen */
-.mcn-gece > div { padding-top: calc(80px + 6vh); gap: 24px; }
-.mcn-gece h1 { font-size: clamp(3rem, min(10.5vw, 17vh), 10rem); line-height: .98; max-width: 9em; text-shadow: 0 6px 40px #000c; }
+.mcn-gece > div { padding-top: calc(80px + 3vh); gap: 20px; }
+.mcn-gece h1 { font-size: clamp(3rem, min(10.5vw, 14vh), 10rem); line-height: .98; max-width: 9em; text-shadow: 0 6px 40px #000c; }
 .mcn-gece h1 span { color: var(--mcn-amber); }

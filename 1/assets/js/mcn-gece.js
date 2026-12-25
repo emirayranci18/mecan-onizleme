@@ -578,7 +578,7 @@ function frame() {
   camera.updateMatrixWorld();
   const roof = new THREE.Vector3(-14, 9, -41).project(camera);
   const button = document.querySelector('.mcn-gece .mcn-dugme').getBoundingClientRect().bottom + scrollY;
-  camera.setViewOffset(w, h, narrow ? w * -.03 : 0, (1 - roof.y) / 2 * h - button - (narrow ? 40 + h * .06 : Math.min(80, h * .08)), w, h);
+  camera.setViewOffset(w, h, narrow ? w * -.03 : 0, (1 - roof.y) / 2 * h - button - (narrow ? 40 + h * .06 : h * .02), w, h);
   camera.updateProjectionMatrix();
 }
 addEventListener('resize', frame);
