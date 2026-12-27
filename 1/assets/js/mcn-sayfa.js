@@ -15,7 +15,7 @@
     const page = pages.includes(hash) ? hash : 'anasayfa';
     document.documentElement.dataset.sayfa = page;
     sections.forEach(s => { s.hidden = page === 'anasayfa' ? pages.includes(s.id) : s.id !== page; });
-    document.querySelectorAll('.mcn-ust nav a').forEach(a => a.toggleAttribute('aria-current', a.hash === '#' + page));
+    document.querySelectorAll('.mcn-ust nav a').forEach(a => a.toggleAttribute('aria-current', a.hash === '#' + (page === 'platform' ? 'filo' : page)));
     scrollTo({ top: 0, behavior: 'instant' });
     dispatchEvent(new Event('resize'));   // the 3D yard re-hangs itself under the home button
   };

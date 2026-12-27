@@ -24,9 +24,8 @@
 <header class="mcn-ust">
   <a href="#anasayfa" class="mcn-marka"><img src="assets/img/marka/mcn-logo.svg" alt="Mecan Vinç" width="132" height="53"></a>
   <nav id="mcn-nav" aria-label="Sayfa bölümleri">
-    <a href="#filo">Vinçler</a>
+    <a href="#filo">Filomuz</a>
     <a href="#hizmetler">Hizmetler</a>
-    <a href="#platform">Platform</a>
     <a href="#sahadan">Sahadan</a>
     <a href="#hakkimizda">Hakkımızda</a>
   </nav>
@@ -47,13 +46,19 @@
     <h2>Hakkımızda</h2>
     <p>MECAN; mobil vinç, personel yükseltici platform, lojistik, ağır nakliyat ve depolama hizmetlerini tek çatı altında sunan Kocaeli / Gebze merkezli bir hizmet firmasıdır. 30 tondan 500 tona uzanan vinç filomuz, her metraja uygun platformlarımız ve kendi nakliye araçlarımızla projelerinizi tek muhatap üzerinden, planlı ve güvenli şekilde yürütüyoruz.</p>
     <ul aria-label="Hizmet alanlarımız"><li>Vinç</li><li>Platform</li><li>Lojistik</li><li>Sepet</li></ul>
+    <div class="mcn-vizyon">
+      <div><h3>Vizyonumuz</h3><p>Vinç, platform, nakliye ve depolamada Kocaeli ve çevresinde ilk akla gelen, güvenilir tek muhatap olmak.</p></div>
+      <div><h3>Misyonumuz</h3><p>Her işi planlı ve güvenli yürütmek; doğru ekipmanı, deneyimli operatörle, söz verdiğimiz zamanda sahaya ulaştırmak.</p></div>
+    </div>
   </section>
 
   <section class="mcn-giris" id="filo">
-    <h2>Vinç filomuz</h2>
+    <div class="mcn-filo-bas">
+      <h2>Filomuz</h2>
+      <nav class="mcn-sekme" aria-label="Filo türü"><a href="#filo" aria-current="page">Vinçler</a><a href="#platform">Platform</a></nav>
+    </div>
     <div class="mcn-secici" role="group" aria-label="Vinç kapasitesi seçin">
-      <button type="button" data-mcn-vinc="mcn-v30">30 <small>ton</small></button>
-      <button type="button" data-mcn-vinc="mcn-v55">55 <small>ton</small></button>
+      <button type="button" data-mcn-vinc="mcn-v30">30–55 <small>ton</small></button>
       <button type="button" data-mcn-vinc="mcn-v110" aria-pressed="true">110 <small>ton</small></button>
       <button type="button" data-mcn-vinc="mcn-v250">250 <small>ton</small></button>
       <button type="button" data-mcn-vinc="mcn-v500">500 <small>ton</small></button>
@@ -63,15 +68,9 @@
       <article class="mcn-vinc" id="mcn-v30">
         <img src="assets/img/filo/mcn-vinc-30-55.jpg" alt="Aselkon kamyon üstü vinç şantiyede" width="689" height="1109">
         <div>
-          <h2>Aselkon <span>30 ton · kamyon üstü</span></h2>
-          <p>Dar alan ve şehir içi operasyonlar; ekipman yerleştirme ve montaj.</p>
+          <h2>Aselkon <span>30–55 ton · kamyon üstü</span></h2>
+          <p>Dar alan ve şehir içi operasyonlar; orta tonaja kadar ekipman yerleştirme ve montaj.</p>
           <ul><li>Pano, trafo ve ekipman yerleştirme</li><li>Malzeme yükleme, indirme ve montaj</li><li>Kendi şasisiyle hızlı intikal</li></ul>
-        </div>
-      </article>
-      <article class="mcn-vinc mcn-fotosuz" id="mcn-v55">
-        <div>
-          <h2>Hidrokon <span>55 ton · mobil</span></h2>
-          <p>Orta tonaj montaj, yükleme ve indirme işleri.</p>
         </div>
       </article>
       <article class="mcn-vinc mcn-aktif" id="mcn-v110">
@@ -105,7 +104,7 @@
   <section id="hizmetler" class="mcn-bolum">
     <h2>Vincin ötesinde, tek planla</h2>
     <dl class="mcn-liste">
-      <div><dt>Mobil vinç kiralama</dt><dd>30, 55, 110, 250 ve 500 ton kapasiteli operatörlü mobil ve kamyon üstü vinçler.</dd></div>
+      <div><dt>Mobil vinç kiralama</dt><dd>30–55, 110, 250 ve 500 ton kapasiteli operatörlü mobil ve kamyon üstü vinçler.</dd></div>
       <div><dt>Platform kiralama</dt><dd>Her çalışma yüksekliği ve zemin koşuluna uygun personel yükseltici platformlar.</dd></div>
       <div><dt>Lojistik</dt><dd>Kamyonet, kamyon ve tır ile küçük parçadan tam yüke proje ve malzeme sevkiyatı, zamanında teslimat.</dd></div>
       <div><dt>Ağır nakliyat</dt><dd>Makine, trafo ve büyük ekipmanların vinç desteğiyle yüklenmesi, taşınması ve indirilmesi.</dd></div>
@@ -124,9 +123,12 @@
   </section>
 
   <section id="platform" class="mcn-bolum mcn-platform">
-    <h2>Her metraj ve araziye uygun platform</h2>
-    <p>Makaslı, eklemli ve teleskopik platformlarla iç ve dış mekânda, düz ya da engebeli zeminde güvenli erişim.</p>
-    <img src="assets/img/platform/mcn-platform.jpg" alt="Makaslı, eklemli ve teleskopik personel yükseltici platformlar" width="824" height="394" loading="lazy">
+    <div class="mcn-filo-bas">
+      <h2>Filomuz</h2>
+      <nav class="mcn-sekme" aria-label="Filo türü"><a href="#filo">Vinçler</a><a href="#platform" aria-current="page">Platform</a></nav>
+    </div>
+    <p>Her metraj ve araziye uygun: makaslı, eklemli ve teleskopik platformlarla iç ve dış mekânda, düz ya da engebeli zeminde güvenli erişim.</p>
+    <img src="assets/img/platform/mcn-platform-tum.jpg" alt="6,5, 8, 12 ve 22 metre makaslı, eklemli ve teleskopik platformlar ile akülü ve dizel forkliftler" width="736" height="312" loading="lazy">
     <ul>
       <li><b>6,5 m</b> makaslı</li><li><b>8 m</b> makaslı</li><li><b>12 m</b> makaslı</li>
       <li><b>22 m</b> makaslı</li><li><b>Eklemli</b> platform</li><li><b>Teleskopik</b> platform</li>
@@ -156,7 +158,7 @@
         <label>Adınız<input name="ad" autocomplete="name"></label>
         <label>İşin yeri<input name="yer" placeholder="Gebze OSB"></label>
         <label>Tarih<input name="tarih" type="date"></label>
-        <label>Tonaj<select name="tonaj"><option value="">Bilmiyorum</option><option>30 ton</option><option>55 ton</option><option>110 ton</option><option>250 ton</option><option>500 ton</option></select></label>
+        <label>Tonaj<select name="tonaj"><option value="">Bilmiyorum</option><option>30–55 ton</option><option>110 ton</option><option>250 ton</option><option>500 ton</option></select></label>
         <label class="mcn-genis">Ne yapılacak?<textarea name="is" rows="3" placeholder="Trafo yerleştirme, yaklaşık 12 ton"></textarea></label>
       </div>
     <ul>
