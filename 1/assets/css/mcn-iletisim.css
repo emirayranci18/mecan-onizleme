@@ -1,4 +1,4 @@
-.mcn-iletisim { margin: 140px 12px 0; padding: clamp(40px, 7vw, 96px) max(20px, calc(var(--mcn-kenar) - 12px)); background: var(--mcn-yuzey); border: 1px solid var(--mcn-cizgi); border-radius: 32px; }
+.mcn-iletisim { margin: 140px 12px 0; padding: clamp(40px, 7vw, 96px) max(20px, calc(var(--mcn-kenar) - 12px)); }
 .mcn-iletisim h2 { font-size: clamp(2.25rem, 6vw, 5rem); max-width: 14ch; margin-bottom: 56px; }
 .mcn-iletisim ul { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
 .mcn-iletisim li { padding: 28px; background: var(--mcn-yuzey-2); border-radius: var(--mcn-kose); }
